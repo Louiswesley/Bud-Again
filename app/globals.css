@@ -1,0 +1,31 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Imported original CSS variables and styles to preserve look */
+:root {
+    --primary-orange: #e66a15;
+    --dark-brown: #2c1a11;
+    --light-cream: #faf5f0;
+    --soft-orange: #fff3eb;
+    --text-color: #4a3b32;
+    --white: #ffffff;
+    --transition: all 0.3s ease;
+}
+
+body {
+  @apply bg-white text-[var(--text-color)] leading-7 font-sans;
+}
+
+/* Preserve the main visual styles from original CSS for parity */
+.hero-content h2 { font-family: 'Playfair Display', serif; }
+.font-serif { font-family: 'Playfair Display', serif; }
+
+/* Reuse existing styles where Tailwind doesn't directly map */
+.container { width: 90%; max-width: 1200px; margin: 0 auto; }
+
+.btn-primary { background-color: var(--primary-orange); color: var(--white); }
+.btn-secondary { border: 2px solid var(--white); }
+
+/* Small utilities for colors used in components */
+.text-orange-600 { color: var(--primary-orange); }

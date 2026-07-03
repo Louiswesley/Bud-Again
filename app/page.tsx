@@ -1,30 +1,11 @@
+'use client'
+
 import React from 'react'
+import BookingForm from './components/BookingForm'
 
 export default function Home() {
   return (
     <main>
-      <header className="bg-white shadow sticky top-0 z-50">
-        <div className="container mx-auto px-4 py-3 flex items-center justify-between">
-          <div className="flex items-center gap-3">
-            <span className="text-2xl text-orange-600">✿✿</span>
-            <div>
-              <h1 className="font-serif text-2xl lowercase">bud again</h1>
-              <small className="text-sm">Body Treatment and Massage</small>
-            </div>
-          </div>
-          <nav>
-            <ul className="hidden md:flex gap-6">
-              <li><a href="#home">Home</a></li>
-              <li><a href="#about">About</a></li>
-              <li><a href="#services">Services</a></li>
-              <li><a href="#marketplace">Marketplace</a></li>
-              <li><a href="#contact">Contact</a></li>
-            </ul>
-          </nav>
-          <a href="#contact" className="hidden md:inline-block bg-orange-600 text-white px-4 py-2 rounded">Book Appointment</a>
-        </div>
-      </header>
-
       <section id="home" className="relative bg-cover bg-center h-[80vh]" style={{ backgroundImage: "url('https://images.unsplash.com/photo-1544161515-4ab6ce6db874?auto=format&fit=crop&q=80&w=1600')" }}>
         <div className="absolute inset-0 bg-gradient-to-r from-[#2c1a11e0] to-[#2c1a1140]"></div>
         <div className="container mx-auto px-4 relative z-10 h-full flex items-center">
@@ -192,34 +173,7 @@ export default function Home() {
             </div>
           </div>
 
-          <div className="bg-white text-[#4a3b32] p-8 rounded">
-            <h3 className="text-center mb-4">Schedule Your Retreat</h3>
-            <form>
-              <div className="mb-4">
-                <label className="block mb-2">Your Full Name</label>
-                <input className="w-full p-3 border rounded" placeholder="e.g., Amara Okafor" />
-              </div>
-              <div className="mb-4">
-                <label className="block mb-2">Phone Number</label>
-                <input className="w-full p-3 border rounded" placeholder="e.g., 08012345678" />
-              </div>
-              <div className="mb-4">
-                <label className="block mb-2">Select Primary Service</label>
-                <select className="w-full p-3 border rounded">
-                  <option>Swedish Massage Therapy</option>
-                  <option>Deep Tissue Focus Massage</option>
-                  <option>Hot Herbal Body Scrub</option>
-                  <option>Premium Collagen Facial</option>
-                  <option>Deluxe Feet & Hand Care</option>
-                </select>
-              </div>
-              <div className="mb-4">
-                <label className="block mb-2">Preferred Date</label>
-                <input type="date" className="w-full p-3 border rounded" />
-              </div>
-              <button className="w-full bg-orange-600 text-white p-3 rounded">Secure My Slot</button>
-            </form>
-          </div>
+          <BookingForm />
         </div>
       </section>
 
